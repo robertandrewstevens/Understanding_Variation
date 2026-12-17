@@ -1,0 +1,142 @@
+http://web.utk.edu/~wparr/566syllabus.html
+
+Statistics 566 - Statistical Techniques in Industrial Processes
+
+To be taught: Fall Semester 1996 (Typically offered Monday & Wednesday, 5:05 - 6:20, during fall semesters)
+Monday & Wednesday 5:05 - 6:20
+Glocker 51
+Make-up classes Friday 5:05 - 6:20 (Unless another time acceptable to the entire class can be found)
+
+Professor: Dr. William C. Parr
+332 Stokely Management Center
+974-1631 (Office, Voice Mail)
+Home: 531-2926
+Office Fax: 974-2490
+Email: wparr@utk.edu <mailto:wparr@utk.edu> 
+Home Page: <http://web.utk.edu/~wparr>
+
+Textbooks:
+1) Lecture Notes and Case Notes available at Graphic Creations (Must purchase - will be available by beginning of second week of classes)
+2) Wheeler, Don (1995). Advanced Statistical Process Control. (Must purchase)
+3) Handouts to be distributed through course
+
+
+Objectives:
+This course is designed to introduce the student to effective use of those statistical techniques most often applicable in an industrial setting. These techniques for management of variation are presented in the context of strategies for improvement of processes. We discuss both the theory and the application of these techniques, in an integrated fashion.
+Methodology:
+Students will be presented with control chart theory and methodology, and a framework for applying designed experimentation. Extensive discussion will focus on management and behavioral issues. Students will be exposed to industrial applications, including the opportunity to meet with people currently working in industry and hear about common industrial applications. There will be substantial reading and homework assignments, often in the form of case preparation.
+Prerequisite:
+Previous exposure to statistics (Suitable prerequisites would include an undergraduate course in statistics (not only in probability), or completion of year 1 of the UTK MBA program), or consent of instructor.
+
+
+
+
+A Question Based View of the Course:
+
+What are some useful overall (high level) strategies I can use for process study, improvement, and design?
+
+How does my process work?
+Flow, Policies and Procedures, Standards, Training, and Feedback loops
+
+How well does my process work?
+Measurement and Operational definitions
+Common & special cause distinctions
+Components of variation
+
+Where are the opportunities for improvement?
+Pareto, Components of Variation, and Cycle time analysis
+
+How can I improve my process?
+
+How can I know I have improved my process, and how can I maintain those improvements?
+
+
+
+Topics covered with suggested readings from Wheeler (The order of listing is not the order of coverage):
+
+(Over two thirds of total class time will be spent on topics 1, 3, 6, 7, 8, and 15.)
+
+1) Strategies for Process Study, Improvement and Design - This discussion will begin in the first two classes, but we will return to it repeatedly throughout the semester.
+
+Suggested readings: Chapter 1: Shewhart's Control Charts
+
+2) Simple Tools for Process Study, Improvement and Design - A very brief discussion of cause and effect diagrams, scatter plots, histograms, run plots, flow charts, and Pareto charts
+
+3) Basic Control charts - The common cause / special cause model. Partitioning variation. The mathematics of control charts. p, c, u, R and Xbar, s and Xbar, and MR and X charts.
+
+Suggested readings: Chapter 4: Control Charts for Measurements, Chapter 11: Control Charts for Count Data, and (for more of the theory) Chapter 2: Statistics Versus Parameters and Chapter 3: Estimating Dispersion Parameters
+
+4) Process Capability - Basic concepts of capability study. Planning capability studies. Capability indices, including their weaknesses.
+
+Suggested Readings: Chapter 8: Capability Confusion
+
+5) Operational Definitions 
+
+6) Subgrouping Strategy - Insights and guidelines for determining subgrouping strategies, given objectives and current process knowledge
+
+Suggested Readings: Chapter 6: Rational Sampling and Rational Subgrouping
+
+7) Components of Variation - Decomposition of variation into that occurring at each of two or more "levels," including variation due to fixed trends.
+
+8) Study of Measurement Processes - A process for study of measurement processes. The weakness of gage studies as commonly practiced.
+
+9) The Analytic - Enumerative Distinction - Practical implications of this distinction for real problems of prediction.
+
+Chapter 19: Some Differences Between Theory and Practice
+
+10) Specialized control charts:
+Short run control charts - Methods for dealing with job shop or other short run situations.
+EWMA and CUSUM charts - Discussion of special adaptations of control charts to incorporate information "local" in time, and not merely for a single subgroup, in a more formal way.
+Correlated data and control charts
+Multivariate Control Charts -- Methods for simultaneously dealing with multiple variables
+
+Suggested Readings: Chapter 14: Exponentially Weighted Moving Averages, Chapter 13: The Cumulative Sum Technique, and Chapter 12: Control Charts for Autocorrelated Data, and Chapter 15: Multivariate Charts
+
+11) Statistical Tolerancing - Comparison of statistical and classical tolerancing, with discussion of implications of each.
+
+12) Dorian Shainin - A review of the contributions of Shainin, including precontrol and multi-vari analysis
+
+Suggested Readings: Chapter 16, Section 3, "Precontrol"
+
+13) Considerations in the Use of Control Charts --- Discussion of a variety of issues, including the rationale behind three-sigma limits, the dependability of computed control limits, discerning capability of control charts, and issues in the choice of control chart type
+
+Suggested Readings: Chapter 5: Three Sigma Limits, Chapter 7: The Quality of Control Limits, Chapter 9: Power Functions for Control Charts, and Chapter 10: Comparing Different Types of Control Charts
+
+14) Recent Developments in Control Chart Theory and Practice - Differs from semester to semester, material selected based on observed interest of class, time availability, and interesting trends in the literature and practice) 
+
+
+Grading:
+
+Grades will be determined based on a midterm exam, a final exam, a team project, and homework, as follows:
+
+Numerical Average = (Midterm + Homework + Final Exam + Project) / 4
+
+Homework will include both team case write-ups and individual assignments.
+
+It is assumed that all taking the class will participate fully by preparation prior to class meetings, timely completion of all assignments, and seeking to improve understanding in areas where weakness exists. Failure in this regard will not be tolerated, and may result in grades substantially below those which the formula above would otherwise indicate.
+Homework policy:
+
+Homework will include regular written assignments to "work problems" as well as write-ups of a number of cases which will be worked during the semester. Homework assignments will be given strict due dates which must be observed. Late homework will not be accepted.
+Team Project:
+
+Each class member will complete, as part of a team of students from the class, a project using the strategies and methods of the class to study a process they care about. Details on this component of the class will be covered in the second and third weeks of class.
+
+
+Learning:
+
+How does learning occur in this course? We use a variety of methods. 
+
+Working problems, turning them in, and receiving feedback --- This method is especially helpful in helping you to understand your level of technical competence.
+
+Lecture --- Not my favorite, but sometimes the best way to communicate technical material.
+
+Reading --- Both the Wheeler textbook and the handouts have much to offer. Take advantage.
+
+Case preparation and discussion --- This work gives you the opportunity to extend your basic technical understanding to applications requiring more situation/problem diagnosis, interpretation, analysis, interpretation and decision making.
+
+Project --- Your team project will give you the chance to apply what you have learned in a real context. For many, this opportunity is a major learning event, as questions which were not raised (or perhaps were avoided) in other portions of the course arise in the team project.
+
+
+
+
+Select this link to return to the Stat 566 Home Page <Stat566.html>.
